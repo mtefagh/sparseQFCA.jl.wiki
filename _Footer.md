@@ -1,1 +1,1 @@
-Copyright © 2019-2020 [sparseQFCA](https://mtefagh.github.io/sparseQFCA.jl/)
+Copyright © 2019-2022 [sparseQFCA](https://mtefagh.github.io/sparseQFCA.jl/)
